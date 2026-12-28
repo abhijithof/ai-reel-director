@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: selfie-astronaut-dream
+expected_outcome: |
+  A reel pack with selfie-based character sheets including a child age variant, a memory-style story with a match cut, timed multi-shot video prompts with audio and continuity locks, model assignment per scene, and an edit plan.
